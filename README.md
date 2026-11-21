@@ -14,6 +14,19 @@ modal run run_deepswe.py --tag ours --init /data/runs/mid/best.pt
 modal run push_checkpoints.py --run mid --repo-id arkobera77/system-one-qwen2.5-0.5b
 ```
 
+## Training data
+
+Only **50k samples** were used for pretraining and **50k samples** for mid-training.
+
+## Latest evaluation results
+
+| Checkpoint | Tricky top-1 | Gen loss | Gen top-1 | Scale | Step |
+|---|---:|---:|---:|---:|---:|
+| `/data/runs/pre/best.pt` | 0.5296 | 3.9235 | 0.2427 | 24.1 | 1800 |
+| `/data/runs/mid/best.pt` | 0.8470 | 4.0837 | 0.2375 | 25.9 | 300 |
+
+Post-training was skipped. DeepSWE is skipped when 0.5B embeddings are unavailable.
+
 ## Secrets
 
 - `hf-secret`: Hugging Face token
