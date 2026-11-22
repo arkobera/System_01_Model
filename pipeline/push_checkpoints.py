@@ -25,5 +25,5 @@ def push(run: str, repo_id: str):
 
 
 @app.local_entrypoint()
-def main(run: str = "mid", repo_id: str = "arkobera77/system-one-qwen2.5-0.5b"):
+def main(run: str = "mid", repo_id: str = "guldasta/system-one-qwen2.5-0.5b"):
     print(push.remote(run, repo_id))
